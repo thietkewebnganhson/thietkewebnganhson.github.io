@@ -180,6 +180,9 @@
   </script>
 </head>
 <body>
+  <!-- Rainbow Paint Spectrum Top Bar -->
+  <div class="rainbow-top-bar" aria-hidden="true"></div>
+
   <!-- Header / Navigation -->
   <header class="site-header" id="top">
     <div class="container header-inner">
@@ -212,15 +215,18 @@
         <div class="hero-content">
           <div class="eyebrow">
             <span class="dot-palette" aria-hidden="true">
-              <i style="background:#0284c7"></i>
-              <i style="background:#ea580c"></i>
-              <i style="background:#059669"></i>
+              <i style="background:#ef4444"></i>
+              <i style="background:#f97316"></i>
               <i style="background:#eab308"></i>
+              <i style="background:#10b981"></i>
+              <i style="background:#06b6d4"></i>
+              <i style="background:#2563eb"></i>
+              <i style="background:#9333ea"></i>
             </span>
-            Giải pháp từ <a href="https://www.tlptech.vn/" target="_blank" rel="noopener">TLPtech.vn</a> • Chuyên biệt Ngành Sơn
+            Giải pháp từ <a href="https://www.tlptech.vn/" target="_blank" rel="noopener">TLPtech.vn</a> • 7 Sắc Ngành Sơn
           </div>
 
-          <h1>Thiết Kế Website Chuyên Ngành Sơn — Chuẩn SEO, Bảng Màu Trực Quan &amp; Tăng Tỷ Lệ Chốt Đơn</h1>
+          <h1>Thiết Kế Website <span class="rainbow-text">Chuyên Ngành Sơn</span> — Bảng Màu Trực Quan, Chuẩn SEO &amp; Bứt Phá Doanh Số</h1>
 
           <p class="hero-lead">
             Xây dựng website chuyên nghiệp cho <strong>nhà máy sản xuất sơn, tổng kho phân phối, đại lý sơn nước, sơn công nghiệp, sơn Epoxy và sơn chống thấm</strong>. Tích hợp sẵn bảng màu trực tuyến, công cụ tính định mức sơn theo m², quản lý quy cách lon/thùng và tối ưu tốc độ tải trang vượt trội.
@@ -258,7 +264,7 @@
               <span class="demo-badge">Trải nghiệm tính năng thực tế</span>
               <h2>Mô Phỏng Phối Màu &amp; Tính Định Mức Sơn</h2>
             </div>
-            <span class="swatch-code" id="activeColorCode">TLP-204</span>
+            <span class="swatch-code" id="activeColorCode">TLP-C05</span>
           </div>
 
           <!-- Architectural Wall Preview SVG -->
@@ -271,7 +277,7 @@
                 </linearGradient>
               </defs>
               <!-- Main Painted Wall -->
-              <rect id="wallFill" x="0" y="0" width="420" height="156" fill="#2A9D8F" />
+              <rect id="wallFill" x="0" y="0" width="420" height="156" fill="#06B6D4" />
               <rect x="0" y="0" width="420" height="156" fill="url(#wallLight)" />
               <!-- Baseboard & Floor -->
               <rect x="0" y="152" width="420" height="6" fill="#f8fafc" />
@@ -292,21 +298,27 @@
               <ellipse cx="376" cy="162" rx="14" ry="4" fill="#334155" />
             </svg>
             <div class="room-caption">
-              <strong id="activeColorName">Xanh Ngọc Bích Hiện Đại</strong>
+              <strong id="activeColorName">Xanh Lam Ngọc Hiện Đại</strong>
               <span id="activeColorMeta">Sơn nội thất lau chùi tối ưu • Độ phủ 12 m²/lít</span>
             </div>
           </div>
 
-          <!-- Swatch Selector -->
-          <div class="swatch-strip" role="radiogroup" aria-label="Chọn màu sơn mô phỏng">
-            <button type="button" class="swatch-btn active" data-hex="#2A9D8F" data-code="TLP-204" data-name="Xanh Ngọc Bích Hiện Đại" data-meta="Sơn nội thất lau chùi tối ưu • Độ phủ 12 m²/lít" style="--swatch:#2A9D8F" aria-label="Xanh Ngọc Bích"></button>
-            <button type="button" class="swatch-btn" data-hex="#F3EFE6" data-code="TLP-101" data-name="Trắng Sứ Kem Ấm" data-meta="Sơn nội thất siêu mịn • Độ phủ 13 m²/lít" style="--swatch:#F3EFE6" aria-label="Trắng Sứ Kem Ấm"></button>
-            <button type="button" class="swatch-btn" data-hex="#1D4ED8" data-code="TLP-308" data-name="Xanh Đại Dương" data-meta="Sơn ngoại thất bền màu UV • Độ phủ 11 m²/lít" style="--swatch:#1D4ED8" aria-label="Xanh Đại Dương"></button>
-            <button type="button" class="swatch-btn" data-hex="#E07A5F" data-code="TLP-412" data-name="Cam Đất Terracotta" data-meta="Sơn trang trí điểm nhấn • Độ phủ 11 m²/lít" style="--swatch:#E07A5F" aria-label="Cam Đất Terracotta"></button>
-            <button type="button" class="swatch-btn" data-hex="#E9C46A" data-code="TLP-505" data-name="Vàng Nắng Mai" data-meta="Sơn ngoại thất chống bám bụi • Độ phủ 12 m²/lít" style="--swatch:#E9C46A" aria-label="Vàng Nắng Mai"></button>
-            <button type="button" class="swatch-btn" data-hex="#8D99AE" data-code="TLP-602" data-name="Xám Xi Măng Tối Giản" data-meta="Sơn hiệu ứng & nội thất • Độ phủ 10 m²/lít" style="--swatch:#8D99AE" aria-label="Xám Xi Măng"></button>
-            <button type="button" class="swatch-btn" data-hex="#3A5A40" data-code="TLP-709" data-name="Xanh Rêu Cổ Điển" data-meta="Sơn phủ bóng mờ cao cấp • Độ phủ 12 m²/lít" style="--swatch:#3A5A40" aria-label="Xanh Rêu Cổ Điển"></button>
-            <button type="button" class="swatch-btn" data-hex="#334155" data-code="TLP-810" data-name="Ghi Đậm Kiến Trúc" data-meta="Sơn chống thấm & công nghiệp • Độ phủ 10 m²/lít" style="--swatch:#334155" aria-label="Ghi Đậm Kiến Trúc"></button>
+          <!-- Swatch Selector (14-color Rainbow Paint Fan Deck) -->
+          <div class="swatch-strip" role="radiogroup" aria-label="Chọn màu sơn 7 sắc cầu vồng mô phỏng">
+            <button type="button" class="swatch-btn" data-hex="#EF4444" data-code="TLP-R01" data-name="Đỏ Ruby Nổi Bật" data-meta="Sơn trang trí điểm nhấn nội thất • Độ phủ 11 m²/lít" style="--swatch:#EF4444" aria-label="Đỏ Ruby"></button>
+            <button type="button" class="swatch-btn" data-hex="#F97316" data-code="TLP-O02" data-name="Cam San Hô Rực Rỡ" data-meta="Sơn ngoại thất bền màu UV • Độ phủ 11 m²/lít" style="--swatch:#F97316" aria-label="Cam San Hô"></button>
+            <button type="button" class="swatch-btn" data-hex="#FACC15" data-code="TLP-Y03" data-name="Vàng Nắng Mai Tươi Sáng" data-meta="Sơn ngoại thất chống bám bụi • Độ phủ 12 m²/lít" style="--swatch:#FACC15" aria-label="Vàng Nắng Mai"></button>
+            <button type="button" class="swatch-btn" data-hex="#10B981" data-code="TLP-G04" data-name="Xanh Lục Bảo Tươi Mát" data-meta="Sơn nội thất kháng khuẩn • Độ phủ 12 m²/lít" style="--swatch:#10B981" aria-label="Xanh Lục Bảo"></button>
+            <button type="button" class="swatch-btn active" data-hex="#06B6D4" data-code="TLP-C05" data-name="Xanh Lam Ngọc Hiện Đại" data-meta="Sơn nội thất lau chùi tối ưu • Độ phủ 12 m²/lít" style="--swatch:#06B6D4" aria-label="Xanh Lam Ngọc"></button>
+            <button type="button" class="swatch-btn" data-hex="#2563EB" data-code="TLP-B06" data-name="Xanh Chàm Đại Dương" data-meta="Sơn ngoại thất chống thấm cao cấp • Độ phủ 11 m²/lít" style="--swatch:#2563EB" aria-label="Xanh Chàm Đại Dương"></button>
+            <button type="button" class="swatch-btn" data-hex="#9333EA" data-code="TLP-V07" data-name="Tím Oải Hương Sang Trọng" data-meta="Sơn phủ bóng mờ nội thất • Độ phủ 12 m²/lít" style="--swatch:#9333EA" aria-label="Tím Oải Hương"></button>
+            <button type="button" class="swatch-btn" data-hex="#EC4899" data-code="TLP-P08" data-name="Hồng Đỗ Quyên Trẻ Trung" data-meta="Sơn nội thất siêu mịn không mùi • Độ phủ 13 m²/lít" style="--swatch:#EC4899" aria-label="Hồng Đỗ Quyên"></button>
+            <button type="button" class="swatch-btn" data-hex="#E07A5F" data-code="TLP-T09" data-name="Cam Đất Terracotta" data-meta="Sơn hiệu ứng kiến trúc Địa Trung Hải • Độ phủ 11 m²/lít" style="--swatch:#E07A5F" aria-label="Cam Đất Terracotta"></button>
+            <button type="button" class="swatch-btn" data-hex="#84CC16" data-code="TLP-L10" data-name="Xanh Lá Mạ Năng Lượng" data-meta="Sơn nội thất trẻ em an toàn VOC thấp • Độ phủ 12 m²/lít" style="--swatch:#84CC16" aria-label="Xanh Lá Mạ"></button>
+            <button type="button" class="swatch-btn" data-hex="#14B8A6" data-code="TLP-M11" data-name="Xanh Bạc Hà Thanh Lịch" data-meta="Sơn nội thất chống nấm mốc • Độ phủ 12 m²/lít" style="--swatch:#14B8A6" aria-label="Xanh Bạc Hà"></button>
+            <button type="button" class="swatch-btn" data-hex="#F3EFE6" data-code="TLP-W12" data-name="Trắng Sứ Kem Ấm" data-meta="Sơn nội thất siêu mịn bán chạy nhất • Độ phủ 13 m²/lít" style="--swatch:#F3EFE6" aria-label="Trắng Sứ Kem Ấm"></button>
+            <button type="button" class="swatch-btn" data-hex="#94A3B8" data-code="TLP-S13" data-name="Xám Xi Măng Tối Giản" data-meta="Sơn hiệu ứng bê tông hiện đại • Độ phủ 10 m²/lít" style="--swatch:#94A3B8" aria-label="Xám Xi Măng"></button>
+            <button type="button" class="swatch-btn" data-hex="#334155" data-code="TLP-D14" data-name="Ghi Đậm Kiến Trúc" data-meta="Sơn công nghiệp & chống thấm tường đứng • Độ phủ 10 m²/lít" style="--swatch:#334155" aria-label="Ghi Đậm Kiến Trúc"></button>
           </div>
 
           <!-- Quick Paint Coverage Calculator -->
@@ -339,6 +351,17 @@
         </div>
       </div>
     </section>
+
+    <!-- Rainbow Paint Spectrum Strip -->
+    <div class="paint-spectrum-strip" aria-hidden="true">
+      <span style="background:#ef4444"></span>
+      <span style="background:#f97316"></span>
+      <span style="background:#facc15"></span>
+      <span style="background:#10b981"></span>
+      <span style="background:#06b6d4"></span>
+      <span style="background:#2563eb"></span>
+      <span style="background:#9333ea"></span>
+    </div>
 
     <!-- Specialized Features Section -->
     <section class="section" id="tinh-nang">

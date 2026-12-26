@@ -29,12 +29,20 @@
       swatches.forEach((b) => b.classList.remove('active'));
       btn.classList.add('active');
 
-      if (wallFill) wallFill.setAttribute('fill', btn.dataset.hex || '#2A9D8F');
-      if (colorCode) colorCode.textContent = btn.dataset.code || '';
+      const hex = btn.dataset.hex || '#06B6D4';
+      if (wallFill) wallFill.setAttribute('fill', hex);
+      if (colorCode) {
+        colorCode.textContent = btn.dataset.code || '';
+        colorCode.style.borderLeft = `6px solid ${hex}`;
+      }
       if (colorName) colorName.textContent = btn.dataset.name || '';
       if (colorMeta) colorMeta.textContent = btn.dataset.meta || '';
     });
   });
+
+  if (colorCode) {
+    colorCode.style.borderLeft = '6px solid #06B6D4';
+  }
 
   // Paint Coverage & Can Estimator
   const wallAreaInput = document.getElementById('wallArea');
