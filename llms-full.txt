@@ -1,0 +1,35 @@
+# Tài Liệu Chi Tiết: Dịch Vụ Thiết Kế Website Chuyên Ngành Sơn — TLPtech.vn
+
+## 1. Giới thiệu đơn vị triển khai
+**TLPtech** (https://www.tlptech.vn) do ông **Trần Đặng Duy Tân** sáng lập và điều hành kỹ thuật, có văn phòng tại Số 4 Đường Đào Trí, Phường Phú Thuận, Quận 7, TP. Hồ Chí Minh. TLPtech chuyên thiết kế website chuẩn SEO, lập trình Web App & Mobile App (iOS/Android), cung cấp Cloud NVMe Hosting tốc độ cao và đăng ký tên miền tại Việt Nam.
+
+Trang `https://thietkewebnganhson.github.io/` là chuyên trang giới thiệu giải pháp website & phần mềm dành riêng cho các doanh nghiệp kinh doanh trong lĩnh vực sơn và vật liệu phủ.
+
+## 2. Phân khúc khách hàng ngành sơn phục vụ
+- **Nhà máy sản xuất & Thương hiệu sơn (OEM/ODM)**: Website nhận diện thương hiệu cao cấp, tuyển đại lý toàn quốc, kho tài liệu kỹ thuật TDS/MSDS, hỗ trợ đa ngôn ngữ Việt/Anh/Trung.
+- **Tổng kho & Đại lý phân phối sơn nước**: Trưng bày đa thương hiệu (Dulux, Jotun, Nippon, Kova, Mykolor, Spec...), quản lý biến thể dung tích 1L/5L/18L/20Kg, bảng giá chiết khấu và tối ưu Local SEO.
+- **Doanh nghiệp Sơn Công Nghiệp, Sơn Epoxy, Sơn Chống Thấm**: Trình bày hệ sơn sàn, sơn kết cấu thép, định mức kg/m², quy trình thi công từng lớp và hồ sơ công trình thực tế.
+- **Hệ sinh thái Web App / Mobile App ngành sơn**: App đặt hàng B2B cho đại lý cấp 1/cấp 2, quét mã QR trên nắp thùng sơn để chống hàng giả & tích điểm thợ sơn, CRM quản lý công nợ và tồn kho.
+
+## 3. Thông số kỹ thuật & Cam kết
+- **Hạ tầng**: Cloud NVMe Enterprise 100%, Redis Cache, SSL miễn phí, backup định kỳ, cam kết uptime 99.9%.
+- **SEO & AEO**: Cấu trúc HTML5 chuẩn 1 thẻ H1, Schema JSON-LD (`ProfessionalService`, `Service`, `FAQPage`), OpenGraph/Twitter Cards, tốc độ tải nhanh đạt chuẩn Core Web Vitals.
+- **Chính sách bàn giao & Bảo hành**: Bàn giao mã nguồn rõ ràng, hướng dẫn quản trị 1-1, bảo hành và bảo trì kỹ thuật miễn phí trọn đời cho các lỗi phát sinh từ hệ thống.
+
+## 4. Hỏi - Đáp Thường Gặp (FAQ)
+
+### Q1: Website ngành sơn của TLPtech có tích hợp bảng màu online và công cụ tính định mức sơn không?
+Có. TLPtech tích hợp sẵn module bảng màu sơn trực tuyến (tra cứu theo mã màu, nhóm sắc độ, xem phối cảnh tường thực tế) và công cụ tính lượng sơn cần dùng theo diện tích m², số lớp sơn và quy cách thùng 18L/5L/1L.
+
+### Q2: Chi phí thiết kế website ngành sơn là bao nhiêu?
+- Gói cơ bản theo mẫu (cửa hàng, đại lý sơn): 6.000.000 – 12.000.000 VNĐ.
+- Gói chuyên nghiệp theo yêu cầu (nhà máy, thương hiệu sơn, tổng kho): 12.000.000 – 30.000.000 VNĐ.
+- Gói Web App / Mobile App ngành sơn: Báo giá theo bảng phân tích tính năng chi tiết.
+
+### Q3: Thời gian triển khai website mất bao lâu?
+Từ 5 – 10 ngày làm việc đối với gói theo mẫu tối ưu ngành sơn, và 15 – 30 ngày làm việc đối với gói thiết kế độc quyền theo yêu cầu.
+
+### Q4: Liên hệ tư vấn trực tiếp bằng cách nào?
+- Hotline / Zalo: **0984 114 860**
+- Email: **info@tlptech.vn** | **tantran@tlptech.vn**
+- Form tư vấn trực tuyến: https://www.tlptech.vn/tao-yeu-cau-ho-tro

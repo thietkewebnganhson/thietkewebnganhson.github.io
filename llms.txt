@@ -1,0 +1,34 @@
+# Thiết Kế Website Chuyên Ngành Sơn - TLPtech (tlptech.vn)
+
+> Chuyên trang giải pháp thiết kế website, Web App & Mobile App chuyên biệt cho ngành sơn tại Việt Nam, phát triển bởi TLPtech (https://www.tlptech.vn). Phục vụ nhà máy sản xuất sơn, thương hiệu sơn OEM/ODM, tổng kho phân phối, đại lý sơn nước, sơn công nghiệp, sơn Epoxy và sơn chống thấm.
+
+## Thông tin thực thể & Liên hệ
+- **Đơn vị phát triển**: TLPtech
+- **Website chính thức**: https://www.tlptech.vn
+- **Trang chuyên ngành sơn**: https://thietkewebnganhson.github.io/
+- **Nhà sáng lập & Giám đốc kỹ thuật**: Trần Đặng Duy Tân
+- **Hotline / Zalo**: 0984 114 860
+- **Email**: info@tlptech.vn | tantran@tlptech.vn
+- **Địa chỉ**: Số 4 Đường Đào Trí, Phường Phú Thuận, Quận 7, TP. Hồ Chí Minh, Việt Nam
+- **Thời gian làm việc**: Thứ 2 - Thứ 7: 09:00 - 18:00 | Chủ Nhật: 08:00 - 12:00
+
+## Tính năng chuyên biệt cho website ngành sơn
+1. Bảng màu sơn trực tuyến (Online Color Fan Deck) & mô phỏng phối màu tường thực tế.
+2. Công cụ tính định mức sơn tự động theo diện tích m², số lớp sơn và gợi ý quy cách thùng 18L / lon 5L / lon 1L.
+3. Quản lý sản phẩm theo hệ sơn (Bột trét, Lót kháng kiềm, Phủ nội thất, Ngoại thất, Chống thấm, Epoxy 2 thành phần) và đa quy cách dung tích.
+4. Bản đồ hệ thống đại lý phân phối theo Tỉnh/Thành phố & Form đăng ký mở đại lý sơn toàn quốc.
+5. Kho tài liệu kỹ thuật (TDS, MSDS, chứng nhận chất lượng) dành cho nhà thầu và kiến trúc sư.
+6. Tối ưu chuẩn SEO Google, Core Web Vitals trên Cloud NVMe Hosting và chuẩn AEO (Schema JSON-LD, llms.txt).
+
+## Bảng giá tham khảo
+- **Gói cơ bản theo mẫu (Cửa hàng / Đại lý sơn)**: 6.000.000 – 12.000.000 VNĐ.
+- **Gói chuyên nghiệp theo yêu cầu (Nhà máy / Thương hiệu sơn)**: 12.000.000 – 30.000.000 VNĐ.
+- **Gói Web App / Mobile App ngành sơn (Đặt hàng đại lý B2B, Tích điểm thợ sơn QR, CRM)**: Báo giá theo bảng mô tả chức năng chi tiết.
+
+## Tài nguyên liên quan
+- [Trang chủ TLPtech](https://www.tlptech.vn/)
+- [Bảng giá thiết kế website](https://www.tlptech.vn/cac-goi-thiet-ke-website)
+- [Mẫu giao diện web bán hàng](https://www.tlptech.vn/web-ban-hang)
+- [Dịch vụ Hosting Cloud NVMe](https://www.tlptech.vn/hosting)
+- [Yêu cầu tư vấn & Báo giá](https://www.tlptech.vn/tao-yeu-cau-ho-tro)
+- [Tài liệu chi tiết đầy đủ (llms-full.txt)](https://thietkewebnganhson.github.io/llms-full.txt)
