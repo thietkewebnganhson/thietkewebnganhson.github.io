@@ -254,6 +254,13 @@ code {
   align-items: center;
 }
 
+.hero-grid > *,
+.cta-box > *,
+.calc-inputs > *,
+.calc-result > * {
+  min-width: 0;
+}
+
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -523,6 +530,9 @@ h1 {
 
 .calc-inputs input,
 .calc-inputs select {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   font-family: inherit;
   font-size: 0.9rem;
   font-weight: 600;
@@ -1110,7 +1120,7 @@ h1 {
     font-size: 0.94rem;
     line-height: 1.68;
     margin-bottom: 18px;
-    text-align: left;
+    text-align: center;
   }
   .hero-actions {
     flex-direction: column;
@@ -1128,12 +1138,18 @@ h1 {
     padding-top: 14px;
     text-align: center;
   }
+  .metric {
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 10px 6px;
+  }
   .metric strong {
-    font-size: 0.92rem;
+    font-size: 0.88rem;
     line-height: 1.3;
   }
   .metric span {
-    font-size: 0.74rem;
+    font-size: 0.72rem;
     line-height: 1.35;
     display: block;
     margin-top: 2px;
@@ -1141,6 +1157,7 @@ h1 {
   .hero-demo-card {
     padding: 16px;
     border-radius: 18px;
+    width: 100%;
   }
   .demo-header h2 {
     font-size: 1.02rem;
@@ -1155,18 +1172,21 @@ h1 {
     border-radius: 8px;
   }
   .calc-inputs {
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
+    grid-template-columns: 1fr;
+    gap: 10px;
   }
   .calc-inputs input,
   .calc-inputs select {
     font-size: 16px;
-    padding: 8px;
+    padding: 10px 12px;
   }
   .calc-result {
     grid-template-columns: 1fr 1fr;
     gap: 8px;
     font-variant-numeric: tabular-nums;
+  }
+  .contact-card li {
+    overflow-wrap: anywhere;
   }
   .section {
     padding: 44px 0;
