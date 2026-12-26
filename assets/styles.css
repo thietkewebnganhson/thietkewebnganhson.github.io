@@ -1198,40 +1198,52 @@ h1 {
     padding: 0 14px;
   }
   .header-inner {
-    min-height: 58px;
+    min-height: auto;
+    flex-wrap: wrap;
+    padding: 8px 0 6px;
+    gap: 8px;
   }
   .brand-logo {
-    height: 30px;
+    height: 28px;
   }
   .brand-tag {
     font-size: 0.84rem;
   }
   .menu-toggle {
-    display: flex;
+    display: none;
   }
   .main-nav {
+    display: flex;
+    position: static;
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    background: transparent;
+    padding: 4px 0 2px;
+    border-top: 1px solid var(--border);
+    border-bottom: none;
+    box-shadow: none;
+    gap: 6px;
+  }
+  .main-nav::-webkit-scrollbar {
     display: none;
-    position: absolute;
-    top: 58px;
-    left: 0;
-    right: 0;
-    background: #fff;
-    flex-direction: column;
-    align-items: stretch;
-    padding: 14px 16px 20px;
-    border-bottom: 1px solid var(--border);
-    box-shadow: var(--shadow-md);
-    gap: 10px;
   }
   .main-nav a {
-    padding: 8px 4px;
-    font-size: 0.96rem;
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 6px 11px;
+    font-size: 0.8rem;
+    background: #f1f5f9;
+    color: var(--text);
+    border-radius: 999px;
   }
   .main-nav .nav-cta {
-    text-align: center;
-  }
-  .main-nav.open {
-    display: flex;
+    padding: 6px 12px;
+    font-size: 0.8rem;
   }
   .hero {
     padding: 26px 0 38px;
