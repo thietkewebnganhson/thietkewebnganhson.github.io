@@ -80,4 +80,11 @@
     coatCountSelect.addEventListener('change', updatePaintEstimate);
     updatePaintEstimate();
   }
+
+  // Tap-to-scroll full website preview on touch devices
+  document.querySelectorAll('.scroll-preview').forEach((el) => {
+    el.addEventListener('click', () => {
+      el.classList.toggle('is-scrolling');
+    });
+  });
 })();
